@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "weekId": "2026-W50",
+  "title": "This Week in Hockey — Dec 2026",
+  "updatedAt": "2026-12-12T00:00:00Z",
+  "questions": [
+    {
+      "id": "weekly-2026w50-01",
+      "prompt": "The IIHF World Junior Championship traditionally starts on which day?",
+      "choices": [
+        "December 26 (Boxing Day)",
+        "December 1",
+        "New Year's Day",
+        "Christmas Eve"
+      ],
+      "correctIndex": 0,
+      "explanation": "The tournament opens on Boxing Day and wraps up in early January, making it a holiday tradition in Canada."
+    },
+    {
+      "id": "weekly-2026w50-02",
+      "prompt": "The Spengler Cup, played every year between Christmas and New Year's, is hosted in which Swiss town?",
+      "choices": [
+        "Zurich",
+        "Geneva",
+        "Davos",
+        "St. Moritz"
+      ],
+      "correctIndex": 2,
+      "explanation": "HC Davos has hosted the Spengler Cup since 1923, making it one of the oldest club tournaments in hockey."
+    },
+    {
+      "id": "weekly-2026w50-03",
+      "prompt": "Which WHL team is famous for its huge Teddy Bear Toss game each December?",
+      "choices": [
+        "Calgary Hitmen",
+        "Regina Pats",
+        "Kelowna Rockets",
+        "Seattle Thunderbirds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hitmen fans throw thousands of stuffed animals on the ice after the first home goal, and the toys go to local charities."
+    },
+    {
+      "id": "weekly-2026w50-04",
+      "prompt": "At the 2009 World Juniors in Ottawa, who tied the semifinal against Russia with 5.4 seconds left?",
+      "choices": [
+        "John Tavares",
+        "P.K. Subban",
+        "Jordan Eberle",
+        "Cody Hodgson"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eberle tied it late, then scored in the shootout. Canada went on to win gold."
+    },
+    {
+      "id": "weekly-2026w50-05",
+      "prompt": "The NHL played its very first games in which month of 1917?",
+      "choices": [
+        "October",
+        "November",
+        "January",
+        "December"
+      ],
+      "correctIndex": 3,
+      "explanation": "The NHL's first games were played on December 19, 1917."
+    },
+    {
+      "id": "weekly-2026w50-06",
+      "prompt": "What do fans traditionally throw onto the ice after a player scores a hat trick?",
+      "choices": [
+        "Octopuses",
+        "Hats",
+        "Rubber rats",
+        "Teddy bears"
+      ],
+      "correctIndex": 1,
+      "explanation": "Three goals by one player in a game is a hat trick, and fans celebrate by tossing hats onto the ice."
+    },
+    {
+      "id": "weekly-2026w50-07",
+      "prompt": "The ice-resurfacing machine is commonly named after which inventor?",
+      "choices": [
+        "Frank Selke",
+        "Frank Zamboni",
+        "Frank Calder",
+        "Frank Mahovlich"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frank Zamboni built his first ice resurfacer in California in 1949."
+    },
+    {
+      "id": "weekly-2026w50-08",
+      "prompt": "Which country has won the most gold medals at the IIHF World Junior Championship?",
+      "choices": [
+        "Russia",
+        "Canada",
+        "United States",
+        "Sweden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Canada has won more World Junior golds than any other country."
+    },
+    {
+      "id": "weekly-2026w50-09",
+      "prompt": "How long is a regulation period in an NHL game?",
+      "choices": [
+        "20 minutes",
+        "15 minutes",
+        "25 minutes",
+        "30 minutes"
+      ],
+      "correctIndex": 0,
+      "explanation": "An NHL game has three 20-minute periods of stop-time play."
+    },
+    {
+      "id": "weekly-2026w50-10",
+      "prompt": "At full strength, how many players does each team have on the ice, counting the goalie?",
+      "choices": [
+        "Five",
+        "Seven",
+        "Eight",
+        "Six"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each team plays five skaters plus a goalie when no one is serving a penalty."
+    }
+  ]
+}
