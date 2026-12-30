@@ -1,128 +1,128 @@
 {
   "schemaVersion": 1,
-  "weekId": "2026-W50",
+  "weekId": "2026-W53",
   "title": "This Week in Hockey — Dec 2026",
-  "updatedAt": "2026-12-12T00:00:00Z",
+  "updatedAt": "2026-12-30T20:00:00Z",
   "questions": [
     {
-      "id": "weekly-2026w50-01",
-      "prompt": "The IIHF World Junior Championship traditionally starts on which day?",
+      "id": "weekly-2026w53-01",
+      "prompt": "Which Los Angeles Kings player scored a hat trick in their 9-3 win over the Minnesota Wild on December 22, 2026?",
       "choices": [
-        "December 26 (Boxing Day)",
-        "December 1",
-        "New Year's Day",
-        "Christmas Eve"
+        "Quinton Byfield",
+        "Adrian Kempe",
+        "Artemi Panarin",
+        "Alex Laferriere"
       ],
-      "correctIndex": 0,
-      "explanation": "The tournament opens on Boxing Day and wraps up in early January, making it a holiday tradition in Canada."
+      "correctIndex": 1,
+      "explanation": "Kempe scored three goals and added two assists for his first career five-point game. The Kings had not scored as many as nine goals in a game since February 9, 2016."
     },
     {
-      "id": "weekly-2026w50-02",
-      "prompt": "The Spengler Cup, played every year between Christmas and New Year's, is hosted in which Swiss town?",
+      "id": "weekly-2026w53-02",
+      "prompt": "On December 26, 2026, Macklin Celebrini recorded a point in his 14th straight game, tying the San Jose Sharks record for longest point streak. Which player had set that record?",
       "choices": [
-        "Zurich",
-        "Geneva",
-        "Davos",
-        "St. Moritz"
-      ],
-      "correctIndex": 2,
-      "explanation": "HC Davos has hosted the Spengler Cup since 1923, making it one of the oldest club tournaments in hockey."
-    },
-    {
-      "id": "weekly-2026w50-03",
-      "prompt": "Which WHL team is famous for its huge Teddy Bear Toss game each December?",
-      "choices": [
-        "Calgary Hitmen",
-        "Regina Pats",
-        "Kelowna Rockets",
-        "Seattle Thunderbirds"
-      ],
-      "correctIndex": 0,
-      "explanation": "Hitmen fans throw thousands of stuffed animals on the ice after the first home goal, and the toys go to local charities."
-    },
-    {
-      "id": "weekly-2026w50-04",
-      "prompt": "At the 2009 World Juniors in Ottawa, who tied the semifinal against Russia with 5.4 seconds left?",
-      "choices": [
-        "John Tavares",
-        "P.K. Subban",
-        "Jordan Eberle",
-        "Cody Hodgson"
-      ],
-      "correctIndex": 2,
-      "explanation": "Eberle tied it late, then scored in the shootout. Canada went on to win gold."
-    },
-    {
-      "id": "weekly-2026w50-05",
-      "prompt": "The NHL played its very first games in which month of 1917?",
-      "choices": [
-        "October",
-        "November",
-        "January",
-        "December"
+        "Joe Thornton",
+        "Patrick Marleau",
+        "Brent Burns",
+        "Erik Karlsson"
       ],
       "correctIndex": 3,
-      "explanation": "The NHL's first games were played on December 19, 1917."
+      "explanation": "Celebrini matched the 14-game point streak that Erik Karlsson recorded in 2022/23. Celebrini also scored the only shootout goal that night as the Sharks beat the Vegas Golden Knights 4-3."
     },
     {
-      "id": "weekly-2026w50-06",
-      "prompt": "What do fans traditionally throw onto the ice after a player scores a hat trick?",
+      "id": "weekly-2026w53-03",
+      "prompt": "After firing Jim Hiller on December 27, 2026, whom did the Toronto Maple Leafs name interim head coach?",
       "choices": [
-        "Octopuses",
-        "Hats",
-        "Rubber rats",
-        "Teddy bears"
+        "Gerard Gallant",
+        "Peter DeBoer",
+        "John Tortorella",
+        "Todd McLellan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gallant replaced Hiller after the Maple Leafs had lost seven straight games. Hiller had been hired in June 2026 and lasted 40 games as Toronto's head coach."
+    },
+    {
+      "id": "weekly-2026w53-04",
+      "prompt": "Against which team did Alex Ovechkin collect his 1,700th career NHL point in a 4-2 Washington Capitals win on December 28, 2026?",
+      "choices": [
+        "Pittsburgh Penguins",
+        "New York Rangers",
+        "Edmonton Oilers",
+        "Florida Panthers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ovechkin assisted on Jakob Chychrun's game-winning power-play goal against Edmonton. He became the 10th player in NHL history to reach 1,700 career points."
+    },
+    {
+      "id": "weekly-2026w53-05",
+      "prompt": "On December 29, 2026, the PWHL's Hamilton Havoc won a 3-1 game for the first regulation win in team history. Which team did they beat?",
+      "choices": [
+        "Toronto Sceptres",
+        "Montréal Victoire",
+        "Minnesota Frost",
+        "New York Sirens"
       ],
       "correctIndex": 1,
-      "explanation": "Three goals by one player in a game is a hat trick, and fans celebrate by tossing hats onto the ice."
+      "explanation": "Hamilton beat the reigning Walter Cup champion Montréal Victoire at Place Bell in Laval. Nicole Gosling scored a power-play goal early in the third period, and Elyssa Biederman added another goal 66 seconds later."
     },
     {
-      "id": "weekly-2026w50-07",
-      "prompt": "The ice-resurfacing machine is commonly named after which inventor?",
+      "id": "weekly-2026w53-06",
+      "prompt": "Which country beat defending champion Sweden 5-2 in Red Deer on December 26, 2026, the opening day of the 2027 World Juniors?",
       "choices": [
-        "Frank Selke",
-        "Frank Zamboni",
-        "Frank Calder",
-        "Frank Mahovlich"
-      ],
-      "correctIndex": 1,
-      "explanation": "Frank Zamboni built his first ice resurfacer in California in 1949."
-    },
-    {
-      "id": "weekly-2026w50-08",
-      "prompt": "Which country has won the most gold medals at the IIHF World Junior Championship?",
-      "choices": [
-        "Russia",
+        "Finland",
         "Canada",
         "United States",
-        "Sweden"
-      ],
-      "correctIndex": 1,
-      "explanation": "Canada has won more World Junior golds than any other country."
-    },
-    {
-      "id": "weekly-2026w50-09",
-      "prompt": "How long is a regulation period in an NHL game?",
-      "choices": [
-        "20 minutes",
-        "15 minutes",
-        "25 minutes",
-        "30 minutes"
+        "Czechia"
       ],
       "correctIndex": 0,
-      "explanation": "An NHL game has three 20-minute periods of stop-time play."
+      "explanation": "Finland beat Sweden behind three power-play goals from Oliver Suvanto. Matias Vanhanen recorded a point on every Finnish goal, finishing with one goal and four assists."
     },
     {
-      "id": "weekly-2026w50-10",
-      "prompt": "At full strength, how many players does each team have on the ice, counting the goalie?",
+      "id": "weekly-2026w53-07",
+      "prompt": "Which team beat Ilves Tampere 4-0 on December 30, 2026, to reach its first Spengler Cup final?",
       "choices": [
-        "Five",
-        "Seven",
-        "Eight",
-        "Six"
+        "Adler Mannheim",
+        "SCL Tigers",
+        "HC Davos",
+        "Frölunda HC"
       ],
       "correctIndex": 3,
-      "explanation": "Each team plays five skaters plus a goalie when no one is serving a penalty."
+      "explanation": "Sweden's Frölunda HC reached the final by shutting out Ilves Tampere in the semifinal, in only the club's second appearance at the tournament. No Swedish team had reached a Spengler Cup final since Färjestad BK in 1997."
+    },
+    {
+      "id": "weekly-2026w53-08",
+      "prompt": "On December 29, 1955, Montreal beat Toronto 5-2 at the Forum. Which NHL tradition made its debut in that game?",
+      "choices": [
+        "The mandatory use of helmets",
+        "The use of two referees per game",
+        "Officials in vertically striped uniforms",
+        "Names on the backs of sweaters"
+      ],
+      "correctIndex": 2,
+      "explanation": "That Montreal-Toronto game was the first in which NHL officials wore vertically striped uniforms, a look still used today. Maurice Richard scored for Montreal that night, reaching 500 goals across regular-season and playoff games."
+    },
+    {
+      "id": "weekly-2026w53-09",
+      "prompt": "On December 30, 1989, the Toronto Maple Leafs trailed 6-1 late in the second period, then scored six straight goals to win 7-6 in overtime. Which team did they beat?",
+      "choices": [
+        "Boston Bruins",
+        "Montreal Canadiens",
+        "Detroit Red Wings",
+        "Buffalo Sabres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Toronto came back against Boston at Maple Leaf Gardens, ending a seven-game losing streak. Wendel Clark scored the overtime winner."
+    },
+    {
+      "id": "weekly-2026w53-10",
+      "prompt": "Martin Brodeur recorded the final shutout of his NHL career on December 29, 2014, in a 3-0 win over the Colorado Avalanche. For which team was he playing?",
+      "choices": [
+        "New Jersey Devils",
+        "Chicago Blackhawks",
+        "Minnesota Wild",
+        "St. Louis Blues"
+      ],
+      "correctIndex": 3,
+      "explanation": "Brodeur made 16 saves for the St. Louis Blues in that game. It was the 125th and final shutout of his career, and his first for an NHL team other than the New Jersey Devils."
     }
   ]
 }
